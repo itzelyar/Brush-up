@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "brushedup:iron_brush",
+    "brushedup:golden_brush",
+    "brushedup:diamond_brush",
+    "brushedup:netherite_brush"
+  ]
+}

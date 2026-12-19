@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "F",
+    "M",
+    "S"
+  ],
+  "key": {
+    "F": "minecraft:feather",
+    "M": "minecraft:iron_ingot",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "brushedup:iron_brush",
+    "count": 1
+  }
+}
